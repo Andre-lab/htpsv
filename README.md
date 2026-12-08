@@ -1,6 +1,6 @@
 # htpsv
 
-*H*igh *T*hrougput *P*ipeline for *s*creening *v*ariants
+**H**igh **T**hrougput **P**ipeline for **s**creening **v**ariants
 
 This script was designed to finish the generated primers (with the help of GoldenMutagenesis)
 and replace "NNN" position, which acts as a placeholder for the mutation, with your
